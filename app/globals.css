@@ -1,8 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background-primary: "#050505";
+  --background-secondary: "#0FeF10";
+  --background-tertiary: "#19191A";
+  --content-body: "#CDCBCC";
+  --content-placeholder: "#82707F";
+  --content-headline: "#B2B282";
+  --border-primary: "#19191A";
+  --border-secondary: "#323234";
+  --border-tertiary: "#979798";
+  --accent-purple: "#4B2DB8";
+  --accent-green: "#87BB2D";
+  --accent-pink: "#854468";
 }
 
 @theme inline {
